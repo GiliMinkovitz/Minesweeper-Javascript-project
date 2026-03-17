@@ -1,0 +1,153 @@
+@font-face {
+    font-family: 'Jaini';
+    /* שם הפונט */
+    src: url('../../fonts/Jaini/Jaini-Regular.ttf') format('truetype');
+    font-weight: bolder;
+    font-style: normal;
+}
+
+body {
+    background-color: rgb(41, 41, 41);
+}
+
+#title {
+    margin: auto;
+    margin-top: 8%;
+    text-align: center;
+    width: 60vw;
+    font-size: 780%;
+    font-family: 'Jaini', sans-serif;
+    color: black;
+    text-shadow:
+        -1px -1px 0 white,
+        1px -1px 0 white,
+        -1px 1px 0 white,
+        1px 1px 0 white;
+}
+
+a {
+    text-decoration: none;
+}
+
+#levels {
+    width: 65vw;
+    height: 20vh;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 7%;
+    display: flex;
+}
+
+#choose {
+    width: 40vw;
+    height: 30vh;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 5vh;
+    display: flex;
+}
+
+#easy {
+    color: rgb(50, 101, 255);
+    text-shadow: 0 0 15px rgb(66, 111, 246), 0 0 25px rgb(65, 105, 225);
+}
+
+#medium {
+    color: rgb(255, 20, 147);
+    text-shadow: 0 0 15px rgb(255, 42, 149), 0 0 25px rgb(255, 0, 255);
+}
+
+#hard {
+    color: rgb(57, 255, 20);
+    text-shadow: 0 0 15px rgb(57, 255, 20), 0 0 25px rgb(57, 255, 20);
+}
+
+#lastGame,
+#instructions {
+    color: rgb(255, 208, 20);
+    text-shadow: 0 0 15px rgb(255, 208, 20), 0 0 25px rgb(255, 208, 20);
+}
+
+
+
+.btn1,
+.btn2 {
+    position: relative;
+    color: white;
+    width: 20vw;
+    height: 12vh;
+    line-height: 49px;
+    transition: all 0.3s;
+    background: transparent;
+    border: 0;
+    display: flex;
+    place-content: center;
+    align-items: center;
+    font-size: x-large;
+    border-radius: 15px;
+}
+
+.btn2 {
+    width: 15vw;
+    font-size: larger;
+}
+
+.btn1 span,
+.btn2 span {
+    transition: all 0.3s;
+    line-height: 1;
+}
+
+.btn1::before,
+.btn1::after,
+.btn2::before,
+.btn2::after {
+    content: '';
+    position: absolute;
+    transition: all 0.3s;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    border-radius: 15px;
+}
+
+.btn1::before,
+.btn2::before {
+    left: 4px;
+    z-index: 1;
+    opacity: 0;
+    background: rgba(255, 255, 255, 0.1);
+    transform: scale(0.1, 1);
+    border-radius: 15px;
+}
+
+.btn1:hover::before,
+.btn2:hover::before {
+    opacity: 1;
+    transform: scale(1, 1);
+    border-radius: 15px;
+}
+
+#easy::after {
+    transition: all 0.5s;
+    border: 4px solid rgb(65, 105, 225);
+}
+
+#medium::after {
+    transition: all 0.5s;
+    border: 4px solid rgb(255, 20, 147);
+}
+
+#hard::after {
+    transition: all 0.5s;
+    border: 4px solid rgb(57, 255, 20);
+}
+
+
+.btn1:hover::after,
+.btn2:hover::after {
+    transform: scale(1, .1);
+    opacity: 0;
+}

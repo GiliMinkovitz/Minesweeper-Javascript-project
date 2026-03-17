@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper</title>
+    <link rel="icon" href="../../images/icon.png">
+    <script src="../js/script.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body onload="createBoard()">
+
+    <div id="onBoard">
+        <span id="numOfBooms"></span>
+        <span id="emoji" onclick="refreshGame()">😄</span>
+        <span id="timer"></span>
+    </div>
+    <div id="board"></div> 
+    <span id="mute" onclick="muteAndPlay()"><img id="muteOrPlay"src="../../images/play.png"></span>
+    <span id="stop" onclick="stop()"><img src="../../images/stop.png"></span>
+    <a id="back" href="../html/homePage.html">
+        <img src="../../images/chetz.png">
+    </a>
+
+    <div id="pause">PAUSE</div>
+  
+
+
+</body>
+
+</html>

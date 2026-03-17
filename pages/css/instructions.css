@@ -1,0 +1,46 @@
+/* עיצוב להוראות המשחק */
+
+@font-face {
+    font-family: 'Jaini';
+    src: url('../../fonts/Jaini/Jaini-Regular.ttf') format('truetype');
+    font-weight: bolder;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Coiny";
+    font-style: normal;
+    src: local('Coiny'), url('../../fonts/Coiny-Regular.ttf');
+}
+
+body {
+    background-color: rgb(41, 41, 41);
+    text-align: center;
+    padding: 20px;
+}
+
+#title {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color:rgb(249, 217, 87);
+    margin-top: 3%;
+    font-family: "Coiny";
+}
+
+p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    line-height: 1.6;
+    color: #6a9cca;
+    margin:1%;
+}
+
+a img {
+    position: absolute;
+    right: 3%;
+    bottom: 25px;
+    cursor: pointer;
+    width: 170px;
+    height: 170px;
+}

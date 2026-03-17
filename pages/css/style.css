@@ -1,0 +1,237 @@
+@font-face {
+    font-family: 'DS-DIGIT';
+    src: url('../../fonts/DS-DIGIT.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Jaini';
+    src: url('../../fonts/Jaini/Jaini-Regular.ttf') format('truetype');
+    font-weight: bolder;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Coiny";
+    font-style: normal;
+    src: local('Coiny'), url('../../fonts/Coiny-Regular.ttf');
+}
+
+body {
+    font-size: large;
+    background-color: rgb(41, 41, 41);
+}
+
+#back {
+    position: absolute;
+    right: 2vw;
+    bottom: 6vh;
+    width: 7vw;
+    height: 7vw;
+}
+
+#stop {
+    position: absolute;
+    right: 2vw;
+    bottom: 19vh;
+    width: 8vw;
+    height: 8vw;
+}
+
+#mute {
+    position: absolute;
+    right: 2.5vw;
+    bottom: 35vh;
+    width: 7vw;
+    height: 7vw;
+}
+
+img {
+    width: 100%;
+    height: fit-content;
+}
+
+#onBoard {
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 5vh;
+    background-color: rgb(157, 162, 163);
+}
+
+#timer {
+    width: 5.5vw;
+    text-align: center;
+    font-family: 'DS-DIGIT', sans-serif;
+    font-size: larger;
+    color: red;
+    margin-right: 2vw;
+    background-color: black;
+}
+
+#numOfBooms {
+    width: 5vw;
+    text-align: center;
+    font-family: 'DS-DIGIT', sans-serif;
+    font-size: larger;
+    color: red;
+    margin-left: 2vw;
+    background-color: black;
+}
+
+#board {
+    background-color: rgb(211, 215, 216);
+    margin: auto;
+}
+
+#board div {
+    display: flex;
+}
+
+#board span {
+    display: flex;
+    border: rgb(82, 83, 83) 1px solid;
+    align-items: center;
+    justify-content: center;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/* -------the 'game over' and 'winner' massage ------------*/
+.losser,
+.win {
+    margin: auto;
+    margin-top: 10vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 60vw;
+    height: 50vh;
+}
+
+.gameOver,
+.winner {
+    margin: auto;
+    margin-top: 15%;
+    text-align: center;
+    width: 100%;
+    font-size: 700%;
+    font-family: 'Jaini', sans-serif;
+    color: black;
+    text-shadow:
+        -1.5px -1.5px 0 rgb(255, 42, 149),
+        1.5px -1.5px 0 rgb(57, 255, 20),
+        -1.5px 1.5px 0 rgb(255, 42, 149),
+        1.5px 1.5px 0 red;
+}
+
+.restart {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    color: rgb(255, 20, 147);
+    text-shadow: 0 0 15px rgb(255, 42, 149), 0 0 25px rgb(255, 0, 255);
+    align-items: center;
+    justify-content: center;
+    margin-right: 15vw;
+    margin-top: 10vh;
+    width: 10vw;
+    height: 8vh;
+    border-radius: 25px;
+}
+
+.restart:hover {
+    color: black;
+    font-weight: bolder;
+    background-color: rgb(255, 20, 147);
+}
+
+.toHomePage {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    text-decoration: none;
+    color: rgb(57, 255, 20);
+    text-shadow: 0 0 15px rgb(57, 255, 20), 0 0 25px rgb(57, 255, 20);
+    align-items: center;
+    justify-content: center;
+    margin-left: 12vw;
+    margin-top: 10vh;
+    width: 17vw;
+    height: 8vh;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.toHomePage:hover {
+    color: black;
+    font-weight: bolder;
+    background-color: rgb(57, 255, 20);
+}
+
+
+/* ---------the "No saved games" massage ---------*/
+.none {
+    height: 50vh;
+    width: 75vw;
+    margin: auto;
+    margin-top: 10vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.none .toHomePage {
+    margin-left: 0;
+    color: red;
+    text-shadow: 0 0 15px red, 0 0 25px red;
+    font-size: x-large;
+}
+
+.none .toHomePage:hover {
+    color: black;
+    font-weight: bolder;
+    background-color: red;
+}
+
+.none img {
+    width: 8vw;
+    margin-top: 10.5%;
+    margin-right: 10vw;
+}
+
+.no-game {
+    margin: auto;
+    margin-top: 8%;
+    margin-right: 0;
+    text-align: center;
+    font-size: 780%;
+    width: 60%;
+    font-family: 'Jaini', sans-serif;
+    color: black;
+    text-shadow:
+        -1px -1px 0 red,
+        1px -1px 0 red,
+        -1px 1px 0 red,
+        1px 1px 0 red;
+}
+
+#pause {
+    display: none;
+    position: absolute;
+    width: 30vw;
+    height: 30vh;
+    color: red;
+    background-color: black;
+    text-align: center;
+    align-content: center;
+    font-size: 300%;
+    right: 35%;
+    bottom: 35%;
+    opacity: 0.7;
+    border-radius: 10%;
+    font-family: "Coiny";
+    border: 4.5px solid red;
+}
