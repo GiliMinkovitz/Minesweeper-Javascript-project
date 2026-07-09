@@ -1,4 +1,4 @@
-# Minesweeper (Vanilla Web)
+# Minesweeper
 
 A classic **Minesweeper** implementation built with **HTML/CSS/JavaScript** (no frameworks). Includes **Easy / Medium / Hard** difficulty, a **timer**, **right-click flagging**, **pause/resume**, **sound controls**, and the ability to **resume the last saved game** via `localStorage`.
 
